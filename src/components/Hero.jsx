@@ -213,8 +213,8 @@ my skills through practical projects.
               <div className="relative w-full h-full rounded-[28px] overflow-hidden bg-[#171a14]">
 
                 {/* Image */}
-                <img
-  src={`${import.meta.env.BASE_URL}img2.jpeg`}
+<img
+  src="/PORTFOLIO/img2.jpeg"
   alt="Muhammed Nishad K"
   className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-110"
 />
