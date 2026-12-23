@@ -214,10 +214,10 @@ my skills through practical projects.
 
                 {/* Image */}
                 <img
-                  src="/img2.jpeg"
-                  alt="Muhammed Nishad K"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-110"
-                />
+  src={`${import.meta.env.BASE_URL}img2.jpeg`}
+  alt="Muhammed Nishad K"
+  className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-110"
+/>
 
                 {/* Glass overlay */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-lime-400/10 via-transparent to-white/10 pointer-events-none" />
